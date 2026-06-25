@@ -1,0 +1,26 @@
+{
+  "name": "beriklan-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beriklan Agency OS — AI-powered digital marketing management platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "cd apps/web && npm run dev",
+    "dev:dashboard": "cd apps/dashboard && npm run dev",
+    "dev": "concurrently \"npm run dev:web\" \"npm run dev:dashboard\"",
+    "build:web": "cd apps/web && npm run build",
+    "build:dashboard": "cd apps/dashboard && npm run build",
+    "build": "npm run build:web && npm run build:dashboard",
+    "lint": "npm run lint --workspaces",
+    "typecheck": "npm run typecheck --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

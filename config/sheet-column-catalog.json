@@ -1,0 +1,161 @@
+{
+  "_comment": "Katalog kolom tersedia per sumber data. Format: key=id kolom, label=nama tampilan, type=currency_idr|number|percent|text|date|duration, source_field=nama field di data source, worker=worker yang mengisi kolom ini",
+  "google-ads": {
+    "label": "Google Ads",
+    "skill": "google-ads-api",
+    "worker": "ads-monitor.js",
+    "tab_name": "Google Ads",
+    "columns": [
+      { "key": "date",           "label": "Tanggal",           "type": "date",         "source_field": "date",          "required": true },
+      { "key": "campaign_id",    "label": "Campaign ID",       "type": "text",         "source_field": "campaign_id",   "required": true },
+      { "key": "campaign_name",  "label": "Nama Campaign",     "type": "text",         "source_field": "campaign_name", "required": true },
+      { "key": "status",         "label": "Status",            "type": "text",         "source_field": "status",        "required": false },
+      { "key": "budget",         "label": "Budget Harian (Rp)","type": "currency_idr", "source_field": "budget_micros", "required": false },
+      { "key": "impressions",    "label": "Impressions",       "type": "number",       "source_field": "impressions",   "required": true },
+      { "key": "clicks",         "label": "Clicks",            "type": "number",       "source_field": "clicks",        "required": true },
+      { "key": "ctr",            "label": "CTR (%)",           "type": "percent",      "source_field": "ctr",           "required": true },
+      { "key": "avg_cpc",        "label": "Avg CPC (Rp)",      "type": "currency_idr", "source_field": "avg_cpc",       "required": true },
+      { "key": "cost",           "label": "Biaya (Rp)",        "type": "currency_idr", "source_field": "spend",         "required": true },
+      { "key": "conversions",    "label": "Konversi",          "type": "number",       "source_field": "conversions",   "required": true },
+      { "key": "cpa",            "label": "CPA (Rp)",          "type": "currency_idr", "source_field": "cpa",           "required": true },
+      { "key": "conv_value",     "label": "Nilai Konversi (Rp)","type": "currency_idr","source_field": "conv_value",    "required": false },
+      { "key": "roas",           "label": "ROAS",              "type": "number",       "source_field": "roas",          "required": true },
+      { "key": "search_impr_share","label": "Search Imp. Share","type": "percent",     "source_field": "search_impression_share","required": false },
+      { "key": "quality_score",  "label": "Quality Score",     "type": "number",       "source_field": "quality_score", "required": false },
+      { "key": "negative_keywords","label": "Neg. Keywords",   "type": "number",       "source_field": "negative_count","required": false },
+      { "key": "top_keywords",   "label": "Keyword Terbaik",   "type": "text",         "source_field": "top_keywords",  "required": false },
+      { "key": "snapshot_time",  "label": "Waktu Snapshot",    "type": "text",         "source_field": "snapshot_time", "required": false }
+    ],
+    "default_selected": ["date","campaign_name","status","impressions","clicks","ctr","cost","conversions","cpa","roas"]
+  },
+  "meta-ads": {
+    "label": "Meta Ads",
+    "skill": "meta-ads-manager",
+    "worker": "meta-ads-monitor.js",
+    "tab_name": "Meta Ads",
+    "columns": [
+      { "key": "date",          "label": "Tanggal",            "type": "date",         "source_field": "date",           "required": true },
+      { "key": "campaign_id",   "label": "Campaign ID",        "type": "text",         "source_field": "campaign_id",    "required": true },
+      { "key": "campaign_name", "label": "Nama Campaign",      "type": "text",         "source_field": "campaign_name",  "required": true },
+      { "key": "ad_set",        "label": "Ad Set",             "type": "text",         "source_field": "ad_set",         "required": false },
+      { "key": "status",        "label": "Status",             "type": "text",         "source_field": "status",         "required": false },
+      { "key": "budget",        "label": "Budget (Rp)",        "type": "currency_idr", "source_field": "budget",         "required": false },
+      { "key": "reach",         "label": "Reach",              "type": "number",       "source_field": "reach",          "required": true },
+      { "key": "impressions",   "label": "Impressions",        "type": "number",       "source_field": "impressions",    "required": true },
+      { "key": "frequency",     "label": "Frequency",          "type": "number",       "source_field": "frequency",      "required": false },
+      { "key": "clicks",        "label": "Clicks",             "type": "number",       "source_field": "clicks",         "required": true },
+      { "key": "ctr",           "label": "CTR (%)",            "type": "percent",      "source_field": "ctr",            "required": true },
+      { "key": "cpc",           "label": "CPC (Rp)",           "type": "currency_idr", "source_field": "cpc",            "required": true },
+      { "key": "cpm",           "label": "CPM (Rp)",           "type": "currency_idr", "source_field": "cpm",            "required": false },
+      { "key": "spend",         "label": "Biaya (Rp)",         "type": "currency_idr", "source_field": "spend",          "required": true },
+      { "key": "conversions",   "label": "Konversi",           "type": "number",       "source_field": "conversions",    "required": true },
+      { "key": "cpa",           "label": "CPA (Rp)",           "type": "currency_idr", "source_field": "cpa",            "required": true },
+      { "key": "roas",          "label": "ROAS",               "type": "number",       "source_field": "roas",           "required": false },
+      { "key": "health",        "label": "Health",             "type": "text",         "source_field": "health",         "required": false },
+      { "key": "snapshot_time", "label": "Waktu Snapshot",     "type": "text",         "source_field": "snapshot_time",  "required": false }
+    ],
+    "default_selected": ["date","campaign_name","reach","impressions","clicks","ctr","spend","conversions","cpa","roas"]
+  },
+  "ga4": {
+    "label": "Google Analytics 4",
+    "skill": "ga4",
+    "worker": "analytics-worker.js",
+    "tab_name": "Analytics",
+    "columns": [
+      { "key": "date",             "label": "Tanggal",              "type": "date",        "source_field": "date",                  "required": true },
+      { "key": "sessions",         "label": "Sessions",             "type": "number",      "source_field": "sessions",              "required": true },
+      { "key": "users",            "label": "Users",                "type": "number",      "source_field": "users",                 "required": true },
+      { "key": "new_users",        "label": "New Users",            "type": "number",      "source_field": "new_users",             "required": false },
+      { "key": "bounce_rate",      "label": "Bounce Rate (%)",      "type": "percent",     "source_field": "bounce_rate",           "required": true },
+      { "key": "avg_duration",     "label": "Avg. Durasi Sesi",     "type": "duration",    "source_field": "avg_duration_seconds",  "required": false },
+      { "key": "conversions",      "label": "Konversi",             "type": "number",      "source_field": "conversions",           "required": true },
+      { "key": "conv_rate",        "label": "Conv. Rate (%)",       "type": "percent",     "source_field": "conv_rate",             "required": false },
+      { "key": "organic_sessions", "label": "Organic Sessions",     "type": "number",      "source_field": "organic_users",         "required": true },
+      { "key": "paid_sessions",    "label": "Paid Sessions",        "type": "number",      "source_field": "paid_users",            "required": false },
+      { "key": "social_sessions",  "label": "Social Sessions",      "type": "number",      "source_field": "social_users",          "required": false },
+      { "key": "direct_sessions",  "label": "Direct Sessions",      "type": "number",      "source_field": "direct_users",          "required": false },
+      { "key": "page_views",       "label": "Page Views",           "type": "number",      "source_field": "page_views",            "required": false },
+      { "key": "top_pages",        "label": "Halaman Teratas",       "type": "text",        "source_field": "top_pages",             "required": false },
+      { "key": "top_channel",      "label": "Channel Teratas",       "type": "text",        "source_field": "top_channel",           "required": false },
+      { "key": "goal_value",       "label": "Nilai Goal (Rp)",      "type": "currency_idr","source_field": "goal_value",            "required": false },
+      { "key": "device_mobile_pct","label": "Mobile (%)",           "type": "percent",     "source_field": "device_mobile_pct",     "required": false },
+      { "key": "country_top",      "label": "Negara Teratas",       "type": "text",        "source_field": "country_top",           "required": false }
+    ],
+    "default_selected": ["date","sessions","users","bounce_rate","conversions","organic_sessions","paid_sessions","top_channel"]
+  },
+  "gsc": {
+    "label": "Google Search Console",
+    "skill": "google-ads-api",
+    "worker": "ads-monitor.js",
+    "tab_name": "GSC",
+    "columns": [
+      { "key": "date",         "label": "Tanggal",          "type": "date",    "source_field": "date",                  "required": true },
+      { "key": "page",         "label": "Halaman",          "type": "text",    "source_field": "page",                  "required": true },
+      { "key": "keyword",      "label": "Keyword / Query",  "type": "text",    "source_field": "query",                 "required": true },
+      { "key": "clicks",       "label": "Clicks",           "type": "number",  "source_field": "clicks",                "required": true },
+      { "key": "impressions",  "label": "Impressions",      "type": "number",  "source_field": "impressions",           "required": true },
+      { "key": "ctr",          "label": "CTR (%)",          "type": "percent", "source_field": "ctr",                   "required": true },
+      { "key": "position",     "label": "Posisi Rata-rata", "type": "number",  "source_field": "position",              "required": true },
+      { "key": "index_status", "label": "Status Index",     "type": "text",    "source_field": "index_status",          "required": false }
+    ],
+    "default_selected": ["date","keyword","clicks","impressions","ctr","position"]
+  },
+  "seo": {
+    "label": "SEO Publikasi",
+    "skill": "ai-seo-writer",
+    "worker": "worker-seo.js",
+    "tab_name": "Publikasi SEO",
+    "columns": [
+      { "key": "published_at",     "label": "Tanggal Publish",    "type": "date",    "source_field": "published_at",         "required": true },
+      { "key": "keyword",          "label": "Target Keyword",     "type": "text",    "source_field": "keyword",              "required": true },
+      { "key": "title",            "label": "Judul Artikel",      "type": "text",    "source_field": "title",                "required": true },
+      { "key": "slug",             "label": "Slug",               "type": "text",    "source_field": "slug",                 "required": false },
+      { "key": "article_url",      "label": "URL Artikel",        "type": "text",    "source_field": "article_url",          "required": true },
+      { "key": "platform",         "label": "Platform",           "type": "text",    "source_field": "platform",             "required": false },
+      { "key": "rank_math_score",  "label": "Rank Math Score",    "type": "number",  "source_field": "rank_math_score",      "required": false },
+      { "key": "status",           "label": "Status",             "type": "text",    "source_field": "status",               "required": false },
+      { "key": "gsc_position",     "label": "Posisi GSC",         "type": "number",  "source_field": "gsc_position",         "required": false },
+      { "key": "gsc_clicks_30d",   "label": "Clicks GSC (30hr)", "type": "number",  "source_field": "gsc_clicks_30d",       "required": false },
+      { "key": "gsc_impressions_30d","label":"Impr. GSC (30hr)", "type": "number",  "source_field": "gsc_impressions_30d",  "required": false }
+    ],
+    "default_selected": ["published_at","keyword","title","article_url","rank_math_score","gsc_position","gsc_clicks_30d"]
+  },
+  "backlink": {
+    "label": "Backlink",
+    "skill": "backlink-submitter-pro",
+    "worker": "worker-seo.js",
+    "tab_name": "Backlink",
+    "columns": [
+      { "key": "submitted_at",      "label": "Tanggal Submit",    "type": "date",    "source_field": "submitted_at",        "required": true },
+      { "key": "keyword",           "label": "Keyword Target",    "type": "text",    "source_field": "keyword",             "required": true },
+      { "key": "url_publikasi",     "label": "URL Artikel",       "type": "text",    "source_field": "url_publikasi",       "required": true },
+      { "key": "source_name",       "label": "Sumber Backlink",   "type": "text",    "source_field": "source_name",         "required": true },
+      { "key": "source_url",        "label": "URL Sumber",        "type": "text",    "source_field": "source_url",          "required": false },
+      { "key": "submission_status", "label": "Status Submit",     "type": "text",    "source_field": "submission_status",   "required": true },
+      { "key": "verification_status","label":"Status Verifikasi", "type": "text",    "source_field": "verification_status", "required": false },
+      { "key": "niche",             "label": "Niche",             "type": "text",    "source_field": "niche",               "required": false }
+    ],
+    "default_selected": ["submitted_at","keyword","url_publikasi","source_name","submission_status","verification_status"]
+  },
+  "strategy": {
+    "label": "Strategy Logs",
+    "skill": "portfolio-strategy-skill",
+    "worker": "strategy-logger.js",
+    "tab_name": "Strategy_Logs",
+    "columns": [
+      { "key": "timestamp",        "label": "Timestamp",         "type": "text",   "source_field": "timestamp",        "required": true },
+      { "key": "action_id",        "label": "Action ID",         "type": "number", "source_field": "action_id",        "required": true },
+      { "key": "channel",          "label": "Channel",           "type": "text",   "source_field": "channel",          "required": true },
+      { "key": "action_type",      "label": "Action Type",       "type": "text",   "source_field": "action_type",      "required": true },
+      { "key": "recommendation",   "label": "Recommendation",    "type": "text",   "source_field": "recommendation",   "required": true },
+      { "key": "reasoning",        "label": "Reasoning",         "type": "text",   "source_field": "reasoning",        "required": false },
+      { "key": "status",           "label": "Status",            "type": "text",   "source_field": "status",           "required": true },
+      { "key": "risk_level",       "label": "Risk Level",        "type": "text",   "source_field": "risk_level",       "required": true },
+      { "key": "delegated_worker", "label": "Delegated Worker",  "type": "text",   "source_field": "delegated_worker", "required": false },
+      { "key": "result",           "label": "Result",            "type": "text",   "source_field": "result",           "required": false },
+      { "key": "rollback_id",      "label": "Rollback ID",       "type": "text",   "source_field": "rollback_id",      "required": false },
+      { "key": "approved_by",      "label": "Approved By",       "type": "text",   "source_field": "approved_by",      "required": false }
+    ],
+    "default_selected": ["timestamp","action_id","channel","action_type","recommendation","status","risk_level","delegated_worker","result"]
+  }
+}

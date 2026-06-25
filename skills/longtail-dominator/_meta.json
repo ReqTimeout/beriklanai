@@ -1,0 +1,17 @@
+{
+  "name": "longtail-dominator",
+  "version": "1.0.0",
+  "description": "Own 100 long-tail keywords = 1 big keyword at 95% cheaper CPC",
+  "division": "google-ads",
+  "category": "keyword-strategy",
+  "author": "OpenClaw Agency OS",
+  "created_at": "2026-04-28",
+  "dependencies": ["keyword-miner", "google-ads-strategy"],
+  "scripts": {
+    "generate-clusters": "node scripts/longtail-cluster-generator.js",
+    "analyze-volume": "node scripts/longtail-volume-estimator.js"
+  },
+  "keywords": ["longtail", "keyword-cluster", "low-cpc", "high-intent", "google-ads"],
+  "formula": "FORMULA_6_LONGTAIL_DOMINATION",
+  "client_applicable": ["for-yourtrip", "best-property", "lisaboy", "for-you-tour"]
+}

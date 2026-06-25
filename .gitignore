@@ -1,0 +1,99 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.*.local
+
+# But keep .env.example
+!.env.example
+
+# Database WAL files
+*.db-shm
+*.db-wal
+*.db-journal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Temp
+tmp/
+.cache/
+
+# Backups (keep in backup folder, not in git)
+*.backup
+*.bak
+*_backup_*
+
+# OpenClaw specific (not needed)
+.openclaw/
+.clawhub/
+.githooks/
+
+# Memory system (runtime only)
+memory/
+memory-tiering/
+self-evolving/
+
+# Runtime artifacts
+brain-outbox.json
+chat-inbox.json
+approvals.json
+ACTIVITY.log
+backfill*.log
+
+# Old database backups at root
+agency_*.db
+agency_*.db.backup*
+agency_fixed.db
+agency_recovered.db
+agency.db.backup-*
+
+# Old standalone scripts at root
+audit_best_property.js
+
+# Old docs at root (kept in docs/ folder)
+*.md !README.md !AGENTS.md !docs/*.md
+
+# Old config files at root
+root/
+undefined/
+
+# Old folder structures
+scripts-archive-*/
+delivery-queue/
+devices/
+identity/
+artifacts/
+exports/
+reports/
+templates/
+database/
+db/
+
+# Secrets and credentials
+config/service_account*.json
+config/client_secret*.json
+config/credentials*.json
+skills/*/service-account.json
+*.env.local

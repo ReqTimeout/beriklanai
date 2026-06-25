@@ -1,0 +1,17 @@
+{
+  "name": "competitor-undercut",
+  "version": "1.0.0",
+  "description": "Target competitor keywords to steal their high-intent audience",
+  "division": "google-ads",
+  "category": "competitor-intelligence",
+  "author": "OpenClaw Agency OS",
+  "created_at": "2026-04-28",
+  "dependencies": ["market-research"],
+  "scripts": {
+    "analyze-competitors": "node scripts/competitor-analysis.js",
+    "generate-undercut-ads": "node scripts/competitor-ad-generator.js"
+  },
+  "keywords": ["competitor", "undercut", "brand-bidding", "auction-insights", "google-ads"],
+  "formula": "FORMULA_8_COMPETITOR_STEAL",
+  "client_applicable": ["for-yourtrip", "best-property", "lisaboy", "for-you-tour"]
+}

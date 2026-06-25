@@ -1,0 +1,897 @@
+{
+  "globalRequiredSkills": [
+    "policy-compliance-skill"
+  ],
+  "tasks": {
+    "seo": [
+      "seo-research-master",
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "ads": [
+      "keyword-miner",
+      "campaign-optimizer",
+      "experimentation-skill",
+      "policy-compliance-skill"
+    ],
+    "meta-ads": [
+      "experimentation-skill",
+      "policy-compliance-skill"
+    ],
+    "meta-daily-report": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "meta-weekly-insight": [
+      "causal-attribution-skill",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "meta-campaign-audit": [
+      "experimentation-skill",
+      "policy-compliance-skill"
+    ],
+    "ads-daily-report": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "ads-health-daily": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "policy-compliance-skill"
+    ],
+    "ads-performance-controller": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "keyword-miner",
+      "policy-compliance-skill"
+    ],
+    "ads-weekly-insight": [
+      "ads-strategist",
+      "campaign-optimizer",
+      "keyword-miner",
+      "causal-attribution-skill",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "ads-weekly-strategy": [
+      "ads-strategist",
+      "campaign-optimizer",
+      "keyword-miner",
+      "policy-compliance-skill"
+    ],
+    "ads-strategist": [
+      "ads-strategist",
+      "campaign-optimizer",
+      "keyword-miner",
+      "policy-compliance-skill"
+    ],
+    "keyword-miner": [
+      "keyword-miner",
+      "policy-compliance-skill"
+    ],
+    "campaign-optimizer": [
+      "campaign-optimizer",
+      "policy-compliance-skill"
+    ],
+    "ads-backfill-daily-log": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "analytics": [
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "analytics-daily": [
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "analytics-weekly": [
+      "digital-marketing",
+      "causal-attribution-skill",
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "gsc": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "backlink": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "watchdog": [
+      "policy-compliance-skill"
+    ],
+    "audit-integrity": [
+      "policy-compliance-skill"
+    ],
+    "self-healing": [
+      "policy-compliance-skill"
+    ],
+    "health-digest": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "heartbeat-monitor": [
+      "auto-monitor",
+      "policy-compliance-skill"
+    ],
+    "health-audit": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "division-scoring": [
+      "portfolio-strategy-skill",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "competitor-intelligence": [
+      "portfolio-strategy-skill",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "seo-competitor": [
+      "seo-research-master",
+      "seo-competitor-analysis",
+      "causal-attribution-skill",
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "conversion-funnel": [
+      "digital-marketing",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "analytics-funnel": [
+      "digital-marketing",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "landing-page-audit": [
+      "landing-page-optimizer",
+      "experimentation-skill",
+      "policy-compliance-skill"
+    ],
+    "budget-pacing": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "owner-brief-am": [
+      "executive-narrative-skill",
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "owner-brief-pm": [
+      "executive-narrative-skill",
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "report-daily": [
+      "google-sheets-api",
+      "google-docs-skill",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "report-weekly": [
+      "google-sheets-api",
+      "google-docs-skill",
+      "executive-narrative-skill",
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "report-monthly": [
+      "google-sheets-api",
+      "google-docs-skill",
+      "executive-narrative-skill",
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "outbound-prospect-research": [
+      "desearch-web-search",
+      "scrape-web",
+      "jina-ai-reader",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "outbound-email-sender": [
+      "gmail",
+      "email-mail-master",
+      "email-marketing-channels",
+      "copywriting-pro",
+      "policy-compliance-skill"
+    ],
+    "outbound-form-submitter": [
+      "playwright",
+      "scrape-web",
+      "policy-compliance-skill"
+    ],
+    "outbound-social-search": [
+      "instagram-search",
+      "playwright",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "outbound-dm-sender": [
+      "openclaw-whatsapp",
+      "copywriting-pro",
+      "policy-compliance-skill"
+    ],
+    "outbound-engagement": [
+      "instagram-search",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "outbound-content-learner": [
+      "causal-attribution-skill",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "outbound-weekly-report": [
+      "google-sheets-api",
+      "reporting",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "outbound-stability-monitor": [
+      "policy-compliance-skill"
+    ],
+    "skill-experimentation": [
+      "experimentation-skill",
+      "growth-hacker",
+      "policy-compliance-skill"
+    ],
+    "skill-executive-narrative": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "skill-portfolio-strategy": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "skill-compliance-audit": [
+      "policy-compliance-skill"
+    ],
+    "db-backup": [
+      "policy-compliance-skill"
+    ],
+    "skill-worker-wire-audit": [
+      "policy-compliance-skill"
+    ],
+    "division-scorecard-daily": [
+      "executive-narrative-skill",
+      "marketing-analytics",
+      "policy-compliance-skill"
+    ],
+    "outbound:prospect-research": [
+      "desearch-web-search",
+      "scrape-web",
+      "jina-ai-reader",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "outbound:email-send": [
+      "gmail",
+      "email-mail-master",
+      "email-marketing-channels",
+      "copywriting-pro",
+      "policy-compliance-skill"
+    ],
+    "outbound:form-submit": [
+      "playwright",
+      "scrape-web",
+      "policy-compliance-skill"
+    ],
+    "outbound:social-search": [
+      "instagram-search",
+      "playwright",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "outbound:dm-send": [
+      "openclaw-whatsapp",
+      "copywriting-pro",
+      "policy-compliance-skill"
+    ],
+    "outbound:engagement": [
+      "instagram-search",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "outbound:weekly-report": [
+      "google-sheets-api",
+      "reporting",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "notification-dispatcher": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "memory-indexer": [
+      "policy-compliance-skill"
+    ],
+    "seo-backlink-report": [
+      "reporting",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "cns-watcher": [
+      "policy-compliance-skill"
+    ],
+    "strategist-daily": [
+      "digital-marketing",
+      "portfolio-strategy-skill",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "strategist-weekly": [
+      "digital-marketing",
+      "portfolio-strategy-skill",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "strategist-monthly": [
+      "digital-marketing",
+      "portfolio-strategy-skill",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "strategist-action-runner": [
+      "digital-marketing",
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "google-ads-control-loop": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "keyword-miner",
+      "policy-compliance-skill"
+    ],
+    "extract-campaign-dna": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "keyword-intelligence": [
+      "digital-marketing",
+      "keyword-miner",
+      "campaign-optimizer",
+      "policy-compliance-skill"
+    ],
+    "c7-queue-guardrails": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "keyword-miner",
+      "policy-compliance-skill"
+    ],
+    "dayparting-optimizer": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "location-optimizer": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "device-optimizer": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "ad-creative-tracker": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "audience-setup": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "landing-page-correlation": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "google-ads-pattern-analyzer": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "google-ads-pattern-skill",
+      "playbook-system",
+      "policy-compliance-skill"
+    ],
+    "google-ads-pattern-application": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "google-ads-pattern-skill",
+      "playbook-system",
+      "policy-compliance-skill"
+    ],
+    "action-approvals": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "action-approve": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "action-reject": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "ads-profile-upsert": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "ads-profile-show": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "negative-kw-approvals": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "negative-kw-approve": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "negative-kw-reject": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "service-sheets-sync": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "reconciliation-daily": [
+      "portfolio-strategy-skill",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "data-consistency-check": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "strategy-log-sync": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "briefing-orchestrator": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "briefing-orchestrator-am": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "briefing-orchestrator-pm": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "daily-client-brief-v2": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "ads-briefing-am": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "ads-briefing-pm": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "master-analysis": [
+      "digital-marketing",
+      "portfolio-strategy-skill",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "portfolio-weekly-summary": [
+      "digital-marketing",
+      "portfolio-strategy-skill",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "dashboard": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "supervision-worker-health": [
+      "policy-compliance-skill"
+    ],
+    "supervision-credential": [
+      "policy-compliance-skill"
+    ],
+    "supervision-data": [
+      "policy-compliance-skill"
+    ],
+    "supervision-memory": [
+      "policy-compliance-skill"
+    ],
+    "supervision-daily-report": [
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "supervision-dead-letters": [
+      "policy-compliance-skill"
+    ],
+    "onboarding-backfill": [
+      "client-onboarding",
+      "seo-research-master",
+      "portfolio-strategy-skill",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "execute-approved": [
+      "policy-compliance-skill"
+    ],
+    "ai-learning": [
+      "policy-compliance-skill"
+    ],
+    "ai-learning-engine": [
+      "self-evolving",
+      "policy-compliance-skill"
+    ],
+    "agency-os-supervisor": [
+      "agency-os",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "queue-processor": [
+      "policy-compliance-skill"
+    ],
+    "openclaw-controller": [
+      "policy-compliance-skill"
+    ],
+    "subagent-pool-manager": [
+      "agency-os",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "conversion-verification": [
+      "conversion-verification",
+      "policy-compliance-skill"
+    ],
+    "data-freshness-check": [
+      "auto-monitor",
+      "marketing-analytics",
+      "policy-compliance-skill"
+    ],
+    "competitor-research": [
+      "market-research",
+      "competitor-watch",
+      "competitor-analysis",
+      "policy-compliance-skill"
+    ],
+    "outbound-daily-orchestrator": [
+      "outbound-daily-orchestrator",
+      "market-research",
+      "reporting",
+      "policy-compliance-skill"
+    ],
+    "outbound-daily-report": [
+      "daily-report-skill",
+      "reporting",
+      "policy-compliance-skill"
+    ],
+    "queue-escalation": [
+      "policy-compliance-skill"
+    ],
+    "weekly-doc-reporter": [
+      "digital-marketing",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "subagent-strategy-all": [
+      "digital-marketing",
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "subagent-learning-all": [
+      "digital-marketing",
+      "policy-compliance-skill"
+    ],
+    "wa-gateway-health": [
+      "auto-monitor"
+    ],
+    "hourly-metrics-collector": [
+      "marketing-analytics",
+      "auto-monitor",
+      "policy-compliance-skill"
+    ],
+    "qs-audit-daily": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "policy-compliance-skill"
+    ],
+    "google-ads-anomaly-detector": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "auto-monitor",
+      "policy-compliance-skill"
+    ],
+    "google-ads-phase-aware-bidding": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "keyword-miner",
+      "policy-compliance-skill"
+    ],
+    "google-ads-mcc-verification": [
+      "portfolio-strategy-skill",
+      "policy-compliance-skill"
+    ],
+    "google-ads-business-context-refresh": [
+      "portfolio-strategy-skill",
+      "keyword-miner",
+      "policy-compliance-skill"
+    ],
+    "google-ads-pattern-auto-promotion": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "google-ads-pattern-skill",
+      "playbook-system",
+      "policy-compliance-skill"
+    ],
+    "diagnosis-master-daily": [
+      "digital-marketing",
+      "portfolio-strategy-skill",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "cron-maintenance-token-refresh": [
+      "policy-compliance-skill"
+    ],
+    "cron-maintenance-automap": [
+      "policy-compliance-skill"
+    ],
+    "cron-maintenance-ptlisaboy": [
+      "policy-compliance-skill"
+    ],
+    "cron-maintenance-full": [
+      "policy-compliance-skill"
+    ],
+    "work-plan-generator": [
+      "policy-compliance-skill"
+    ],
+    "work-verification-engine": [
+      "policy-compliance-skill"
+    ],
+    "google-ads-daily-brief": [
+      "digital-marketing",
+      "executive-narrative-skill",
+      "policy-compliance-skill"
+    ],
+    "negative-keyword-queue-clearer": [
+      "campaign-optimizer",
+      "policy-compliance-skill"
+    ],
+    "client-onboarding-verify": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "policy-compliance-skill"
+    ],
+    "keyword-miner-wrapper": [
+      "keyword-miner",
+      "policy-compliance-skill"
+    ],
+    "google-ads-audience-setup": [
+      "campaign-optimizer",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "google-ads-bidding-strategy": [
+      "campaign-optimizer",
+      "digital-marketing",
+      "policy-compliance-skill"
+    ],
+    "auction-insights-full": [
+      "market-research",
+      "competitor-watch",
+      "policy-compliance-skill"
+    ],
+    "google-ads-display-campaign": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "google-ads-shopping": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "google-ads-video-campaign": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "market-research",
+      "policy-compliance-skill"
+    ],
+    "ads-creative-generator": [
+      "digital-marketing",
+      "copywriting-pro",
+      "campaign-optimizer",
+      "policy-compliance-skill"
+    ],
+    "conversion-optimizer": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "causal-attribution-skill",
+      "policy-compliance-skill"
+    ],
+    "zero-cpc-keyword-miner": [
+      "keyword-miner",
+      "campaign-optimizer",
+      "policy-compliance-skill"
+    ],
+    "google-ads-winning-engine": [
+      "google-ads-pattern-skill",
+      "playbook-system",
+      "competitor-undercut",
+      "policy-compliance-skill"
+    ],
+    "google-ads-quality-score-audit": [
+      "digital-marketing",
+      "campaign-optimizer",
+      "policy-compliance-skill"
+    ],
+    "self-healing-check": [
+      "agency-os",
+      "self-improving",
+      "policy-compliance-skill"
+    ],
+    "google-ads-token-refresh": [
+      "google-ads-manager",
+      "policy-compliance-skill"
+    ],
+    "dashboard-gen": [
+      "reporting",
+      "policy-compliance-skill"
+    ],
+    "linux-cron-alert": [
+      "policy-compliance-skill"
+    ]
+  },
+  "cronTaskMap": {
+    "ads-monitor": "ads",
+    "meta-ads-monitor": "meta-ads",
+    "seo-writer": "seo",
+    "gsc-indexer": "gsc",
+    "backlink-processor": "backlink",
+    "analytics-weekly": "analytics-weekly",
+    "analytics-funnel": "analytics-funnel",
+    "seo-competitor": "seo-competitor",
+    "ads-daily-report": "ads-daily-report",
+    "ads-health-daily": "ads-health-daily",
+    "ads-performance-controller": "ads-performance-controller",
+    "ads-weekly-insight": "ads-weekly-insight",
+    "ads-weekly-strategy": "ads-weekly-strategy",
+    "meta-daily-report": "meta-daily-report",
+    "meta-weekly-insight": "meta-weekly-insight",
+    "meta-campaign-audit": "meta-campaign-audit",
+    "skill-experimentation": "skill-experimentation",
+    "skill-executive-narrative": "skill-executive-narrative",
+    "skill-portfolio-strategy": "skill-portfolio-strategy",
+    "skill-compliance-audit": "skill-compliance-audit",
+    "skill-worker-wire-audit": "skill-worker-wire-audit",
+    "watchdog-monitor": "watchdog",
+    "heartbeat-monitor": "system-heartbeat-monitor",
+    "self-healing-check": "agency-self-heal",
+    "cns-watcher": "cns-watcher",
+    "dashboard-gen": "run-dashboard",
+    "owner-brief-am": "owner-brief-am",
+    "owner-brief-pm": "owner-brief-pm",
+    "Morning-Brief-v2": "briefing-orchestrator-am",
+    "morning-brief-v2": "briefing-orchestrator-am",
+    "wa-morning-brief": "briefing-orchestrator-am",
+    "Daily-Brief-v2": "briefing-orchestrator-pm",
+    "evening-brief-v2": "briefing-orchestrator-pm",
+    "wa-evening-brief": "briefing-orchestrator-pm",
+    "strategist-action-runner": "strategist-action-runner",
+    "portfolio-weekly-summary": "portfolio-weekly-summary",
+    "report-daily": "report-daily",
+    "report-weekly": "report-weekly",
+    "report-monthly": "report-monthly",
+    "outbound-prospect-research": "outbound-prospect-research",
+    "outbound-email-sender": "outbound-email-sender",
+    "outbound-form-submitter": "outbound-form-submitter",
+    "outbound-social-search": "outbound-social-search",
+    "outbound-dm-sender": "outbound-dm-sender",
+    "outbound-engagement": "outbound-engagement",
+    "outbound-content-learner": "outbound-content-learner",
+    "outbound-weekly-report": "outbound-weekly-report",
+    "notification-dispatcher": "notification-dispatcher",
+    "supervision-worker-health": "supervision-worker-health",
+    "supervision-dead-letters": "supervision-dead-letters",
+    "supervision-data": "supervision-data",
+    "supervision-memory": "supervision-memory",
+    "supervision-credential": "supervision-credential",
+    "supervision-daily-report": "supervision-daily-report",
+    "agency-os-supervisor": "agency-os-supervisor",
+    "openclaw-controller": "openclaw-controller",
+    "memory-indexer": "memory-indexer",
+    "daily-memory-update": "memory-indexer",
+    "analytics-daily": "analytics-daily",
+    "analytics-morning": "analytics-daily",
+    "gsc-hourly": "gsc",
+    "gsc-submission-index": "gsc",
+    "rank-tracker": "gsc",
+    "memory-log-sync": "strategy-log-sync",
+    "strategist-daily": "strategist-daily",
+    "health-audit": "health-audit",
+    "ads-briefing-am": "ads-briefing-am",
+    "ads-briefing-pm": "ads-briefing-pm",
+    "briefing-orchestrator-am": "briefing-orchestrator-am",
+    "briefing-orchestrator-pm": "briefing-orchestrator-pm",
+    "daily-client-brief-v2": "daily-client-brief-v2",
+    "briefing-orchestrator-am-retry": "briefing-orchestrator-am",
+    "briefing-orchestrator-pm-retry": "briefing-orchestrator-pm",
+    "budget-pacing-daily": "budget-pacing",
+    "service-sheets-sync": "service-sheets-sync",
+    "reconciliation-daily": "reconciliation-daily",
+    "onboarding-backfill": "onboarding-backfill",
+    "data-consistency-check": "data-consistency-check",
+    "strategy-log-sync": "strategy-log-sync",
+    "division-scoring": "division-scoring",
+    "competitor-intelligence": "competitor-intelligence",
+    "db-backup": "db-backup",
+    "division-scorecard-daily": "division-scorecard-daily",
+    "ai-learning-daily": "ai-learning",
+    "extract-campaign-dna": "extract-campaign-dna",
+    "keyword-intelligence": "keyword-intelligence",
+    "c7-queue-guardrails": "c7-queue-guardrails",
+    "Google Ads Anomaly Detector": "google-ads-anomaly-detector",
+    "QS Audit Daily": "qs-audit-daily",
+    "hourly-metrics-collector": "hourly-metrics-collector",
+    "google-ads-recommendation-queue": "google-ads-pattern-application",
+    "self-evolving-daily": "ai-learning-engine",
+    "Phase-Aware Bidding Daily": "google-ads-phase-aware-bidding",
+    "dayparting-optimizer": "dayparting-optimizer",
+    "dayparting-precision": "dayparting-optimizer",
+    "location-optimizer": "location-optimizer",
+    "device-optimizer": "device-optimizer",
+    "zero-cpc-keyword-miner": "zero-cpc-keyword-miner",
+    "google-ads-winning-engine": "google-ads-winning-engine",
+    "winning-campaign-executor": "google-ads-winning-engine",
+    "google-ads-mcc-verification": "google-ads-mcc-verification",
+    "google-ads-business-context-refresh": "google-ads-business-context-refresh",
+    "google-ads-pattern-auto-promotion": "google-ads-pattern-auto-promotion",
+    "google-ads-pattern-analyzer": "google-ads-pattern-analyzer",
+    "google-ads-pattern-application": "google-ads-pattern-application",
+    "diagnosis-master-daily": "diagnosis-master-daily",
+    "queue-processor": "queue-processor",
+    "queue-escalation": "queue-escalation",
+    "cron-maintenance-token-refresh": "cron-maintenance-token-refresh",
+    "cron-maintenance-automap": "cron-maintenance-automap",
+    "cron-maintenance-ptlisaboy": "cron-maintenance-ptlisaboy",
+    "cron-maintenance-full": "cron-maintenance-full",
+    "weekly-doc-reporter": "weekly-doc-reporter",
+    "subagent-strategy-all": "subagent-strategy-all",
+    "subagent-learning-all": "subagent-learning-all",
+    "subagent-pool-manager": "subagent-pool-manager",
+    "rag-pattern-learner": "ai-learning-engine",
+    "conversion-verification": "conversion-verification",
+    "data-freshness-check": "data-freshness-check",
+    "competitor-research": "competitor-research",
+    "outbound-daily-orchestrator": "outbound-daily-orchestrator",
+    "outbound-daily-report": "outbound-daily-report",
+    "seo-backlink-daemon": "backlink",
+    "seo-backlink-report": "seo-backlink-report",
+    "wa-gateway-health": "wa-gateway-health",
+    "pdf-weekly-orch": "report-weekly",
+    "work-plan-generator": "work-plan-generator",
+    "work-verification-engine": "work-verification-engine",
+    "google-ads-quality-score-audit": "qs-audit-daily",
+    "google-ads-token-refresh": "google-ads-token-refresh",
+    "linux-cron-alert": "linux-cron-alert"
+  }
+}

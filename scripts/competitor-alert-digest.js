@@ -1,0 +1,173 @@
+// scripts/competitor-alert-digest.js — P8.5 Competitive Alert Daily Digest
+// Purpose: Aggregate unread critical/urgent competitive alerts from past 24h
+// into ONE consolidated Telegram message. Prevents alert fatigue, ensures Boss
+// sees the full picture in one shot, and auto-marks alerts as read.
+//
+// Schedule: 30 8 * * * (daily 08:30 WIB, after morning brief at 08:00)
+//
+// Usage:
+//   node scripts/executor.js competitor-alert-digest
+'use strict';
+
+const sqlite3 = require('sqlite3').verbose();
+
+const DB_PATH = '/root/.openclaw/workspace/agency.db';
+const db = new sqlite3.Database(DB_PATH);
+db.configure('busyTimeout', 5000);
+
+function dbAll(sql, params = []) { return new Promise((r, j) => db.all(sql, params, (e, rows) => e ? j(e) : r(rows || []))); }
+function dbRun(sql, params = []) { return new Promise((r, j) => db.run(sql, params, function(e) { e ? j(e) : r(this); })); }
+
+async function runCompetitorAlertDigest() {
+    const now = new Date();
+    const since = new Date(now.getTime() - 24 * 60 * 60 * 1000).toISOString();
+
+    // 1. Pull all unread critical/urgent alerts from past 24h
+    const alerts = await dbAll(`
+        SELECT a.id, a.client_id, c.nama as client_name, a.alert_type, a.severity,
+               a.competitor_domain, a.title, a.detail, a.delta_pct, a.created_at
+        FROM competitive_alerts a
+        LEFT JOIN clients c ON c.client_id = a.client_id
+        WHERE a.is_read = 0
+          AND a.severity IN ('critical', 'urgent')
+          AND a.created_at >= ?
+        ORDER BY a.severity DESC, a.delta_pct DESC, a.created_at DESC
+    `, [since]);
+
+    // 2. Also include 'warning' alerts from past 24h (for context)
+    const warnings = await dbAll(`
+        SELECT a.id, a.client_id, c.nama as client_name, a.alert_type, a.severity,
+               a.competitor_domain, a.title, a.delta_pct
+        FROM competitive_alerts a
+        LEFT JOIN clients c ON c.client_id = a.client_id
+        WHERE a.is_read = 0
+          AND a.severity = 'warning'
+          AND a.created_at >= ?
+        ORDER BY a.delta_pct DESC LIMIT 10
+    `, [since]);
+
+    // 3. No alerts? Send a "all clear" but only if there were some yesterday
+    if (alerts.length === 0 && warnings.length === 0) {
+        // Check if there were any alerts in past 7 days that are still unread
+        const olderUnread = await dbAll(`
+            SELECT COUNT(*) as cnt FROM competitive_alerts
+            WHERE is_read = 0 AND severity IN ('critical', 'urgent')
+        `);
+
+        if (olderUnread[0].cnt > 0) {
+            // Older unread — remind Boss
+            const { sendAlert } = require('./middleware/alert');
+            await sendAlert(
+                'INFO', 'COMPETITOR_DIGEST_CLEANUP',
+                'All Clients',
+                `Tidak ada alert kompetitif baru 24 jam terakhir.`,
+                `Masih ada ${olderUnread[0].cnt} alert urgent/critical yang belum dibaca dari hari sebelumnya. Cek dashboard untuk review.`,
+                'Login ke admin → Strategy → Market Research → Alerts'
+            );
+        }
+
+        return { status: 'no_alerts', critical: 0, urgent: 0, warning: 0 };
+    }
+
+    // 4. Build consolidated message
+    const lines = [];
+    lines.push(`📊 **COMPETITIVE ALERT DIGEST** — ${now.toISOString().split('T')[0]}`);
+    lines.push(`Periode: 24 jam terakhir`);
+    lines.push('');
+
+    if (alerts.length > 0) {
+        const crit = alerts.filter(a => a.severity === 'critical');
+        const urg = alerts.filter(a => a.severity === 'urgent');
+        lines.push(`🔴 **CRITICAL** (${crit.length})  🟡 **URGENT** (${urg.length})`);
+        lines.push('');
+
+        // Group by client
+        const byClient = {};
+        for (const a of alerts) {
+            const key = a.client_name || a.client_id;
+            if (!byClient[key]) byClient[key] = [];
+            byClient[key].push(a);
+        }
+
+        for (const [client, items] of Object.entries(byClient)) {
+            lines.push(`**${client}** (${items.length} alert):`);
+            for (const a of items.slice(0, 5)) {
+                const icon = a.severity === 'critical' ? '🔴' : '🟡';
+                const delta = a.delta_pct ? ` (${a.delta_pct > 0 ? '+' : ''}${a.delta_pct.toFixed(1)}%)` : '';
+                lines.push(`  ${icon} ${a.title}${delta}`);
+            }
+            if (items.length > 5) {
+                lines.push(`  ... dan ${items.length - 5} lainnya`);
+            }
+            lines.push('');
+        }
+    }
+
+    if (warnings.length > 0) {
+        lines.push(`⚠️ **WARNINGS** (${warnings.length}):`);
+        for (const a of warnings.slice(0, 5)) {
+            const delta = a.delta_pct ? ` (${a.delta_pct > 0 ? '+' : ''}${a.delta_pct.toFixed(1)}%)` : '';
+            lines.push(`  • [${a.client_name}] ${a.title}${delta}`);
+        }
+        if (warnings.length > 5) {
+            lines.push(`  ... dan ${warnings.length - 5} lainnya`);
+        }
+        lines.push('');
+    }
+
+    lines.push(`_Auto-generated by P8.5 competitor-alert-digest cron (08:30 WIB)_`);
+    lines.push(`_Cek detail: admin → Strategy → Market Research → Competitive Alerts_`);
+
+    const summary = lines.join('\n');
+    const topSeverity = alerts.some(a => a.severity === 'critical') ? 'CRITICAL' : 'URGENT';
+
+    // 5. Send to Telegram via sendAlert
+    try {
+        const { sendAlert } = require('./middleware/alert');
+        await sendAlert(
+            alerts.length > 0 ? topSeverity : 'WARNING',
+            'COMPETITOR_DIGEST',
+            alerts.length > 0 ? alerts[0].client_name : 'Multi-Client',
+            summary,
+            `${alerts.length} critical/urgent + ${warnings.length} warnings dari ${Object.keys(alerts.reduce((acc, a) => { acc[a.client_id] = true; return acc; }, {})).length} client`,
+            'Review di admin → Strategy → Market Research',
+            alerts[0]?.client_id
+        );
+    } catch (e) {
+        console.error('[P8.5] Telegram send failed:', e.message);
+        // Don't mark as read if send failed — Boss needs to see them on dashboard
+        return { status: 'send_failed', error: e.message, critical: alerts.length, urgent: warnings.length };
+    }
+
+    // 6. Mark all included alerts as read
+    const allIds = [...alerts.map(a => a.id), ...warnings.map(a => a.id)];
+    if (allIds.length > 0) {
+        const placeholders = allIds.map(() => '?').join(',');
+        await dbRun(
+            `UPDATE competitive_alerts SET is_read = 1 WHERE id IN (${placeholders})`,
+            allIds
+        );
+    }
+
+    return {
+        status: 'ok',
+        critical: alerts.filter(a => a.severity === 'critical').length,
+        urgent: alerts.filter(a => a.severity === 'urgent').length,
+        warning: warnings.length,
+        marked_read: allIds.length,
+        period: '24h'
+    };
+}
+
+module.exports = { runCompetitorAlertDigest };
+
+// Direct CLI run
+if (require.main === module) {
+    runCompetitorAlertDigest().then(r => {
+        console.log('[P8.5] Digest result:', JSON.stringify(r, null, 2));
+        process.exit(0);
+    }).catch(e => {
+        console.error('[P8.5] Digest error:', e);
+        process.exit(1);
+    });
+}

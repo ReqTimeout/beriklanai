@@ -1,0 +1,17 @@
+{
+  "name": "content-to-conversion",
+  "version": "1.0.0",
+  "description": "Bridge SEO organic rankings to paid ads for Quality Score 10/10",
+  "division": "google-ads",
+  "category": "seo-ads-bridge",
+  "author": "OpenClaw Agency OS",
+  "created_at": "2026-04-28",
+  "dependencies": ["seo-research-master", "google-ads-strategy"],
+  "scripts": {
+    "find-bridge-keywords": "node scripts/seo-ads-bridge.js",
+    "track-attribution": "node scripts/cross-channel-attribution.js"
+  },
+  "keywords": ["seo-ads-bridge", "organic-to-paid", "quality-score", "cross-channel", "attribution"],
+  "formula": "FORMULA_5_ORGANIC_PAID_BRIDGE",
+  "client_applicable": ["for-yourtrip", "best-property", "lisaboy", "for-you-tour"]
+}

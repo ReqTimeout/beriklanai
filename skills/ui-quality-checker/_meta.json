@@ -1,0 +1,14 @@
+{
+  "name": "ui-quality-checker",
+  "slug": "ui-quality-checker",
+  "version": "1.0.0",
+  "category": "quality",
+  "description": "Verifies UI consistency against shadboard-inspired design patterns",
+  "commands": {
+    "check": {
+      "description": "Run UI quality check and generate report",
+      "script": "scripts/check.js",
+      "args": ["--fix", "--report"]
+    }
+  }
+}

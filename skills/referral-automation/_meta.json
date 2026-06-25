@@ -1,0 +1,17 @@
+{
+  "name": "referral-automation",
+  "version": "1.0.0",
+  "description": "Automate referral programs - track, credit, and reward referrals",
+  "division": "outbound",
+  "category": "automation",
+  "author": "OpenClaw Agency OS",
+  "created_at": "2026-04-28",
+  "dependencies": [],
+  "scripts": {
+    "generate-links": "node scripts/referral-link-generator.js",
+    "track-flow": "node scripts/referral-tracking.js"
+  },
+  "keywords": ["referral", "automation", "reward", "tracking", "whatsapp"],
+  "formula": "FORMULA_2_VIRAL_LOOP + FORMULA_10_CLIENT_REFERRAL",
+  "client_applicable": ["for-yourtrip", "best-property", "lisaboy", "for-you-tour"]
+}

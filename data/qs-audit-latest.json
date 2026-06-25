@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-04-28T04:05:08.153Z",
+  "data": [
+    {
+      "client_id": "client_1775882428042",
+      "domain": "foryoutour.co.id",
+      "campaign_id": "23738788515",
+      "campaign_name": "For You Tour ID",
+      "avg_qs": 7.4,
+      "keywords_total": 9,
+      "qs_na": 1,
+      "qs_1_3": 0,
+      "qs_4_6": 0,
+      "qs_7_8": 8,
+      "qs_9_10": 0,
+      "spend": 151815.64,
+      "clicks": 187,
+      "conv": 21
+    },
+    {
+      "client_id": "client_1774638038094",
+      "domain": "bestproperty.biz",
+      "campaign_id": "23748714607",
+      "campaign_name": "Best_Property_Listing",
+      "avg_qs": null,
+      "keywords_total": 5,
+      "qs_na": 5,
+      "qs_1_3": 0,
+      "qs_4_6": 0,
+      "qs_7_8": 0,
+      "qs_9_10": 0,
+      "spend": 111287.19,
+      "clicks": 12,
+      "conv": 1
+    },
+    {
+      "client_id": "client_1776762113649",
+      "domain": "lisaboygayacantika.com",
+      "campaign_id": "23783088154",
+      "campaign_name": "Esa Jaya Campaign",
+      "avg_qs": null,
+      "keywords_total": 2,
+      "qs_na": 2,
+      "qs_1_3": 0,
+      "qs_4_6": 0,
+      "qs_7_8": 0,
+      "qs_9_10": 0,
+      "spend": 272508.98,
+      "clicks": 284,
+      "conv": 11
+    }
+  ]
+}

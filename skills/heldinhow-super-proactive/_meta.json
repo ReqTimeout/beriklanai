@@ -1,0 +1,10 @@
+{
+  "name": "heldinhow-super-proactive",
+  "version": "1.0.0",
+  "description": "The ultimate proactive + memory system for AI agents. Combines the best of 11 top-rated skills into one unified architecture.",
+  "author": "heldinhow",
+  "source": "https://github.com/openclaw/skills/tree/main/skills/heldinhow/super-proactive",
+  "rating": 3.580,
+  "tags": ["memory", "proactive", "autonomous", "longterm-memory", "task-queue"],
+  "installed_at": "2026-04-21T04:38:00.000Z"
+}

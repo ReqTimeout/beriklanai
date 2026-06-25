@@ -1,0 +1,38 @@
+{
+  "name": "client-audit-onboarding",
+  "version": "1.0.0",
+  "description": "Comprehensive initial audit for new clients - business context, keyword research, competitor analysis, social media, PDF reports",
+  "category": "client-onboarding",
+  "scripts": [
+    "skill-client-audit-onboarding.js"
+  ],
+  "trigger": [
+    "new_client",
+    "onboarding",
+    "audit",
+    "initial_review",
+    "client_assessment"
+  ],
+  "divisions": [
+    "google_ads",
+    "seo",
+    "analytics",
+    "outbound",
+    "reporting"
+  ],
+  "client_tiers": [
+    "platinum",
+    "gold",
+    "silver"
+  ],
+  "permissions": [
+    "read_client_memory",
+    "write_client_memory",
+    "access_database",
+    "access_google_ads",
+    "access_google_search",
+    "access_google_sheets"
+  ],
+  "created": "2026-04-27",
+  "author": "Agency OS Berlanos"
+}

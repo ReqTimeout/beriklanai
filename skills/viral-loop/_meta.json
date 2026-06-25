@@ -1,0 +1,17 @@
+{
+  "name": "viral-loop",
+  "version": "1.0.0",
+  "description": "Viral referral loops - users bring users for free",
+  "division": "outbound",
+  "category": "growth-hacking",
+  "author": "OpenClaw Agency OS",
+  "created_at": "2026-04-28",
+  "dependencies": [],
+  "scripts": {
+    "track-referrals": "node scripts/viral-referral-tracker.js",
+    "send-referral-message": "node scripts/outbound/viral-referral-sender.js"
+  },
+  "keywords": ["viral-loop", "referral", "k-factor", "growth-hacking", "whatsapp"],
+  "formula": "FORMULA_2_VIRAL_LOOP",
+  "client_applicable": ["for-yourtrip", "best-property", "lisaboy", "for-you-tour"]
+}

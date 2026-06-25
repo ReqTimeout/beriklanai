@@ -1,0 +1,9 @@
+{
+  "Ads-Patrol": true,
+  "Dashboard-Gen": true,
+  "Meta-Patrol": true,
+  "subagent-pool-manager": true,
+  "ads-monitor": false,
+  "Division-Proactive-2h": true,
+  "ads-performance-controller": true
+}

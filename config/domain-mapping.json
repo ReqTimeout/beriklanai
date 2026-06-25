@@ -1,0 +1,161 @@
+{
+  "_comment": "Source of truth for client domain mapping. Auto-generated from database.",
+  "_instructions": "All workers should use this file for client/domain resolution. Update via sync-domain-mapping.js or manually.",
+  "domains": {
+    "bestproperty.biz": {
+      "client_id": "client_1774638038094",
+      "nama": "Best Property Listing",
+      "status": "active",
+      "normalized_domain": "bestproperty.biz",
+      "services": [
+        "google-ads",
+        "analytics"
+      ],
+      "ads": {
+        "customer_id": "8321978664",
+        "campaign_prefixes": [
+          "Best_Property",
+          "Best Property",
+          "Historical Import",
+          "BP_"
+        ],
+        "login_customer_id": "9678844213",
+        "connected": true
+      },
+      "ga4": {
+        "property_id": "508975977",
+        "connected": true
+      },
+      "gsc": {
+        "site_url": "sc-domain:bestproperty.biz",
+        "connected": true,
+        "expected_site_url": "sc-domain:bestproperty.biz"
+      },
+      "meta": {
+        "account_id": "4445471952351623",
+        "connected": true,
+        "note": "Credential tersedia, layanan meta-ads belum aktif"
+      }
+    },
+    "foryourtrip.id": {
+      "client_id": "client_1774674254550",
+      "nama": "ForYourTrip Pariwisata",
+      "status": "active",
+      "normalized_domain": "foryourtrip.id",
+      "services": [
+        "google-ads",
+        "seo",
+        "analytics",
+        "gsc"
+      ],
+      "ads": {
+        "customer_id": "8321978664",
+        "campaign_prefixes": [
+          "For Your Trip Ads",
+          "For Your Trip"
+        ],
+        "login_customer_id": "9678844213",
+        "connected": true
+      },
+      "ga4": {
+        "property_id": "408210107",
+        "connected": true
+      },
+      "gsc": {
+        "site_url": "https://foryourtrip.id/",
+        "connected": true,
+        "expected_site_url": "sc-domain:foryourtrip.id"
+      },
+      "meta": {
+        "account_id": "4445471952351623",
+        "connected": true,
+        "note": "Credential tersedia, layanan meta-ads belum aktif"
+      }
+    },
+    "foryoutour.co.id": {
+      "client_id": "client_1775882428042",
+      "nama": "For You Tour",
+      "status": "active",
+      "normalized_domain": "foryoutour.co.id",
+      "services": [
+        "google-ads",
+        "analytics",
+        "gsc"
+      ],
+      "ads": {
+        "customer_id": "8321978664",
+        "campaign_prefixes": [
+          "For You Tour"
+        ],
+        "login_customer_id": "9678844213",
+        "connected": true
+      },
+      "ga4": {
+        "property_id": "451312652",
+        "connected": true
+      },
+      "gsc": {
+        "site_url": "https://www.foryoutour.co.id/",
+        "connected": true,
+        "expected_site_url": "sc-domain:foryoutour.co.id"
+      },
+      "meta": {
+        "account_id": null,
+        "connected": false,
+        "note": "No meta-ads service"
+      }
+    },
+    "lisaboygayacantika.com": {
+      "client_id": "client_1776762113649",
+      "nama": "PT Lisaboy Gaya Cantika",
+      "status": "active",
+      "normalized_domain": "lisaboygayacantika.com",
+      "services": [
+        "google-ads",
+        "seo",
+        "analytics",
+        "backlink",
+        "gsc",
+        "meta-ads"
+      ],
+      "ads": {
+        "customer_id": "3759100368",
+        "campaign_prefixes": [
+          "Lisaboy"
+        ],
+        "login_customer_id": "9678844213",
+        "connected": true
+      },
+      "ga4": {
+        "property_id": "490485910",
+        "connected": true
+      },
+      "gsc": {
+        "site_url": "http://lisaboygayacantika.com/",
+        "connected": true,
+        "expected_site_url": "sc-domain:lisaboygayacantika.com"
+      },
+      "meta": {
+        "account_id": null,
+        "connected": false,
+        "note": null
+      }
+    }
+  },
+  "ads_shared_account": {
+    "customer_id": "8321978664",
+    "login_customer_id": "9678844213",
+    "campaign_mappings": {
+      "Best_Property*": "client_1774638038094",
+      "Best Property*": "client_1774638038094",
+      "Historical Import*": "client_1774638038094",
+      "BP_*": "client_1774638038094",
+      "For Your Trip Ads*": "client_1774674254550",
+      "For Your Trip*": "client_1774674254550",
+      "For You Tour*": "client_1775882428042",
+      "Lisaboy*": "client_1776762113649"
+    }
+  },
+  "version": "1.0",
+  "last_updated": "2026-05-12T05:15:39.611Z"
+}

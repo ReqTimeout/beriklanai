@@ -1,0 +1,17 @@
+{
+  "name": "zero-cpa-strategy",
+  "version": "1.0.0",
+  "description": "Find zero-competition keywords for Rp50-200 CPC instead of Rp5,000+",
+  "division": "google-ads",
+  "category": "keyword-strategy",
+  "author": "OpenClaw Agency OS",
+  "created_at": "2026-04-28",
+  "dependencies": [],
+  "scripts": {
+    "mine-zero-cpc": "node scripts/zero-cpc-keyword-miner.js",
+    "analyze": "node -e \"const {analyzeZeroCpcCandidates}=require('./skills/zero-cpa-strategy');console.log(JSON.stringify(analyzeZeroCpcCandidates()))\""
+  },
+  "keywords": ["zero-cpc", "low-cpc", "keyword-mining", "cpa-optimization", "google-ads"],
+  "formula": "FORMULA_3_ZERO_CPC_HACK",
+  "client_applicable": ["best-property", "for-yourtrip", "for-you-tour", "lisaboy"]
+}
